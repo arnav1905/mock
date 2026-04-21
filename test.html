@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en"> 
+<!-- Declares HTML5 document and language -->
+
+<head>
+    <meta charset="UTF-8">
+    <!-- Supports all characters -->
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Makes page responsive on mobile -->
+
+    <title>Dashboard</title>
+    <!-- Title shown in browser tab -->
+
+    <!-- Bootstrap CDN (for styling and layout) -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        /* Sidebar styling */
+        .sidebar {
+            height: 100vh; /* Full screen height */
+            background: #343a40; /* Dark background */
+            color: white; /* White text */
+            padding: 20px; /* Space inside sidebar */
+        }
+
+        .sidebar a {
+            color: white; /* Link color */
+            display: block; /* Each link on new line */
+            margin: 10px 0; /* Space between links */
+            text-decoration: none; /* Remove underline */
+        }
+
+        .sidebar a:hover {
+            background: #495057; /* Highlight on hover */
+            padding: 5px; /* Slight padding effect */
+        }
+
+        .card-box {
+            padding: 20px; /* Space inside cards */
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container-fluid">
+    <!-- Full width container -->
+
+    <div class="row">
+        <!-- Creates a row for sidebar + content -->
+
+        <!-- SIDEBAR -->
+        <div class="col-md-2 sidebar">
+            <!-- Takes 2 columns on medium+ screens -->
+
+            <h4>Dashboard</h4>
+            <!-- Sidebar title -->
+
+            <a href="#">Home</a>
+            <a href="#">Students</a>
+            <a href="#">Courses</a>
+            <a href="#">Results</a>
+            <a href="#">Settings</a>
+            <!-- Navigation links -->
+        </div>
+
+        <!-- MAIN CONTENT -->
+        <div class="col-md-10 p-4">
+            <!-- Takes remaining width -->
+
+            <h2>Admin Dashboard</h2>
+            <!-- Page heading -->
+
+            <div class="row">
+                <!-- Row for cards -->
+
+                <div class="col-md-3">
+                    <div class="card text-bg-primary card-box">
+                        <h5>Total Students</h5>
+                        <h3>1200</h3>
+                    </div>
+                </div>
+
+                <div class="col-md-3">
+                    <div class="card text-bg-success card-box">
+                        <h5>Courses</h5>
+                        <h3>35</h3>
+                    </div>
+                </div>
+
+                <div class="col-md-3">
+                    <div class="card text-bg-warning card-box">
+                        <h5>Exams</h5>
+                        <h3>12</h3>
+                    </div>
+                </div>
+
+                <div class="col-md-3">
+                    <div class="card text-bg-danger card-box">
+                        <h5>Results</h5>
+                        <h3>Available</h3>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+</div>
+
+</body>
+</html>
